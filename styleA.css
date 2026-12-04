@@ -1,0 +1,500 @@
+body {
+    margin: 0;
+    background-color: #fbf3ea;
+}
+
+.top-position{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fbf3ea;
+    padding: 10px 20px;
+    overflow: visible;
+}
+
+.merch {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   text-decoration: none;
+   min-width: 0;
+}
+
+.merch span {
+   font-size: clamp(14px, 4vw, 25px);
+   white-space: nowrap;
+}
+
+.logo-img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+    margin-left: 10px;
+}
+
+.img-logo {
+    height: 60px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #d6112f;
+}
+
+.logo span {
+    color: #7a0b1c;
+}
+
+@media (max-width: 480px) {
+    .merch span {
+        display: none;
+    }
+    .merch a{
+        justify-content: space-between;
+        text-decoration: none;
+    }
+    .merch-text .extra {
+        display: none;
+    }
+    .logo {
+        font-size: 20px;
+    }
+}
+
+.dropdown {
+    position: relative;
+    margin-left: auto;
+    margin-right: -5px;
+    margin-bottom: 40px;
+}
+
+#menuBtn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #000;
+    font-size: 15px;
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.bars {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bars i {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: #7f7f7f;
+    border-radius: 2px;
+}
+
+.menu-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: auto;
+    min-width: 180px;
+    background: #fbf3ea;
+    border: 1px solid #7a0b1c;
+    border-radius: 6px;
+    z-index: 200;
+    left: auto;
+    right: 0;
+}
+
+.menu-list.show {
+    display: block;
+}
+
+.menu-list a {
+    display: block;
+    color: #7a0b1c;
+    text-decoration: none;
+    padding: 12px 16px;
+}
+
+.menu-list a:hover {
+    background: #d6112f;
+    color: #fbf3ea;
+}
+
+
+.shop-with-us {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    height: 32px;
+    width: 200px;
+    font-family: 17px;
+    border: 1.5px solid #111;
+    color: #111;
+    background-color: #fbf3ea;
+    cursor: pointer;
+}
+
+.top-about {
+    color: #fff;
+    height: 450px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 7px;
+    padding-right: 5px;
+    background: url(images/Glorious\ Dom.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.header1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+    color: #fbf3ea;
+    margin-top: 70px;
+} 
+
+.header-duo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.paragraph1 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    word-spacing: 4px;
+    margin-left: 2px;
+    margin-top: 30px;
+}
+
+.list {
+    font-size: 14px;
+    font-weight: 500;
+    list-style-type: square;
+    color: #111;
+    margin-top: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.mercha {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.header-trio {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #7a0b1c;
+    margin-top: 10px;
+}
+
+.paragrapher {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    word-spacing: 3px;
+    margin-top: 20px;
+}
+
+
+
+
+.shop-grid1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-left: 10px;
+    margin-top: 35px;
+    margin-right: 5px;
+}
+
+.grid-sizer {
+    display: flex;
+    justify-content: center;
+    max-height: auto;
+    width: auto;
+    margin-bottom: 30px;
+}
+
+.imgg {
+    max-height: 150px;
+    max-width: 200px;
+    border-radius: 8px;
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+}
+
+.imggg {
+    min-height: 80px;
+    max-width: 200px;
+    border-radius: 10px;
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+    margin-top: -12.5px;
+}
+
+.p1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 12px;
+    color: #7a0b1c;
+
+}
+
+.p2 {
+    padding-top: 0;
+    font-size: 11px;
+}
+
+.p2 span {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 
+    'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #7a0b1c;
+    font-weight: bold;
+}
+
+.btnnnn {
+    height: 24px;
+    width: 120px;
+    font-family: 12px;
+    border: none;
+    border-radius: 7px;
+    color: #fbf3ea;
+    background-color: #111;
+    cursor: pointer;
+}
+
+
+.why1 {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 22px;
+    margin-right: 22px;
+}
+
+.icon-circle {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 16px;
+    border-radius: 50px;
+    background: #fbf3ea;
+    border: 1.5px solid #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle i {
+    font-size: 30px;
+    color: #7a0b1c;
+}
+
+.paragraphers {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    margin-top: 40px;
+}
+
+.paragraph-duo {
+    font-weight: bold;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.semi-footer {
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.box1 {
+    width: 370px;
+    height: 250px;
+    background-color: #111;
+    border-radius: 15px;
+    padding-top: 15px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.header-3 {
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-left: 20px;
+}
+
+.h-info {
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 15px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.p-info {
+    height: 30px;
+    width: 300px;
+    background-color: #fbf3ea;
+    border: none;
+    border-radius: 12px;
+    padding: 4px;
+    padding-top: 10px;
+    padding-left: 10px;
+    margin-left: 17px;
+    color: #111;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.link {
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 5px;
+    padding: 4px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+.footer {
+    background: #111;
+    color: #fbf3ea;
+    padding: 30px 20px 16px;
+}
+.footer-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.lister {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer .lin {
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-right: 20px;
+}
+.copyright {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 16px;
+    font-size: 17px;
+}
+
+.copyright span {
+    color: #fff;
+}
+
+.inputer {
+    width: 350px;
+    height: 35px;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid #fff;
+    flex-basis: 90%;
+    background-color: #111;
+    color: #fff;
+}
+
+.btm {
+    color: #fff;
+    background-color: transparent;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: #fff;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.icon {
+    font-size: 30px;
+}
+
+.icon .ion {
+    color: #fff;
+}
+
+.new-line {
+    flex-basis: 100%;
+}
+
+.paragraph3 {
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    word-spacing: 4px;
+}
+
+.header4 {
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    padding-top: 10px;
+    margin-left: 10px;
+}
+
+.logo-imgg {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.contact {
+    text-align: left;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-right: 30px;
+}
+
+.unlimited {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #7a0b1c;
+}

@@ -1,0 +1,231 @@
+body {
+    margin: 0;
+    background-color: #fbf3ea;
+}
+
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fbf3ea;
+    padding: 10px 20px;
+    overflow: visible;
+}
+
+.p-top {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: #d6112f;
+}
+
+.p-top span {
+    color: #7a0b1c;
+}
+
+.logo-img{
+    height: 90px;
+    width: 90px;
+    border-radius: 50px;
+    margin-left: 10px;
+}
+
+.first-img-box {
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url(images/GloriousDom2.jpg);
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 170px;
+}
+
+.img-box {
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url(images/GloriousDom7.jpg);
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+    margin-top: 20px;
+}
+
+.img-boxx {
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url(images/GloriousDom3.jpg);
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+    margin-top: 20px;
+}
+
+.img-boxxx {
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url(images/GloriousDom4.jpg);
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.header1 {
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fbf3ea;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #ed4f4f ;
+}
+
+.paragraph1 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: #fbf3ea;
+}
+
+
+.btn{
+    height: 40px;
+    min-width: 220px;
+    background-color: #ed4f4f;
+    border-radius: 10px;
+    font-size: 18px;
+    color: #fbf3ea;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    background: #7a0b1c;
+    color: #fff;
+    padding: 30px 20px 16px;
+}
+.footer-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.lister {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer .lin {
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-right: 20px;
+}
+.copyright {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 16px;
+    font-size: 17px;
+}
+
+.inputer {
+    width: 320px;
+    height: 35px;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid #fff;
+    flex-basis: 90%;
+    background-color: #7a0b1c;
+    color: #fff;
+}
+
+.btm {
+    color: #fff;
+    background-color: transparent;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: #fff;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.icon {
+    font-size: 30px;
+}
+
+.icon .ion {
+    color: #fff;
+}
+
+.new-line {
+    flex-basis: 100%;
+}
+
+.paragraph3 {
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    word-spacing: 4px;
+}
+
+.header4 {
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    padding-top: 10px;
+    margin-left: 10px;
+}
+
+.logo-imgg {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.contact {
+    text-align: left;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-right: 30px;
+}
+
+.unlimited {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #7a0b1c;
+}
